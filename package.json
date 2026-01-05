@@ -1,0 +1,14 @@
+{
+  "name": "heizungstool-monorepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:beratung": "npm --workspace apps/beratung run dev",
+    "dev:mieter": "npm --workspace apps/mieter run dev",
+    "build:beratung": "npm --workspace apps/beratung run build",
+    "build:mieter": "npm --workspace apps/mieter run build"
+  }
+}
